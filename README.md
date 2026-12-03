@@ -1,31 +1,3 @@
-# MyDataSiswa (`QuestAPI_0122`)
-
-Aplikasi Android berbasis **Jetpack Compose** untuk mengelola data siswa (Full CRUD) yang terhubung dengan REST API lokal (`http://10.0.2.2/umyTI/`) menggunakan **Retrofit**, **Kotlinx Serialization**, dan arsitektur **MVVM + Repository**.
-
----
-
-## Fitur Aplikasi (CRUD)
-
-- **Read All (Home):** Menampilkan seluruh daftar data siswa dari server (`bacaTeman.php`).
-- **Create (Entry):** Menambahkan data siswa baru (`nama`, `alamat`, `telpon`) ke server (`insertTM.php`).
-- **Read Detail (Detail):** Menampilkan detail satu data siswa saat kartu siswa diklik (`baca1Teman.php`).
-- **Update (Edit):** Mengubah data siswa yang dipilih melalui form edit (`editTM.php`).
-- **Delete (Hapus):** Menghapus data siswa dengan dialog konfirmasi (`deleteTM.php`).
-
----
-
-## Endpoint API
-
-| Operasi | Method | Endpoint |
-| --- | --- | --- |
-| Ambil semua siswa | `GET` | `bacaTeman.php` |
-| Tambah siswa | `POST` | `insertTM.php` |
-| Ambil detail 1 siswa | `GET` | `baca1Teman.php/{id}` |
-| Edit data siswa | `PUT` | `editTM.php/{id}` |
-| Hapus data siswa | `DELETE` | `deleteTM.php/{id}` |
-
----
-
 ## Screenshot Semua Operasi
 
 ### Screenshot Sebelumnya (Home & Tambah Siswa)
@@ -37,19 +9,23 @@ Aplikasi Android berbasis **Jetpack Compose** untuk mengelola data siswa (Full C
 ---
 
 ### 1. Halaman Home — Menampilkan Daftar Siswa (`GET`)
-<!-- Tempel screenshot halaman Home yang menampilkan daftar siswa di sini -->
+<img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/bbf0bb90-6912-400f-bb26-c8a18c72027b" />
 
 ### 2. Halaman Tambah Siswa — Form & Hasil Tambah (`POST`)
-<!-- Tempel screenshot form Tambah Siswa dan hasil data baru di halaman Home di sini -->
+<img width="1853" height="1078" alt="image" src="https://github.com/user-attachments/assets/2a23ead6-0b97-4544-a194-3aa1c01ce39e" />
+Hasil Tambah
+<img width="1856" height="1047" alt="image" src="https://github.com/user-attachments/assets/54af4ffb-3325-40b7-8769-44e256cd9dee" />
 
 ### 3. Halaman Detail Siswa (`GET` Detail)
-<!-- Tempel screenshot halaman Detail Siswa setelah kartu siswa diklik di sini -->
+<img width="1856" height="1070" alt="image" src="https://github.com/user-attachments/assets/6956a697-1c55-4099-93a5-50d4f59c4cd9" />
 
 ### 4. Halaman Edit Siswa — Form Edit & Hasil Update (`PUT`)
-<!-- Tempel screenshot halaman Edit Siswa saat diubah dan hasil data terbaru di Home/Detail di sini -->
+<img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/c4f948a7-fb33-4bc0-8870-801b3ca7d64b" />
+Hasil Update
+<img width="1860" height="1078" alt="image" src="https://github.com/user-attachments/assets/ba208bd7-1c19-4b81-986e-51ed31413bb4" />
 
 ### 5. Hapus Siswa — Dialog Konfirmasi & Hasil Hapus (`DELETE`)
-<!-- Tempel screenshot dialog konfirmasi "Perhatian ! / Apakah yakin akan menghapus ini ?" dan hasil di Home setelah data terhapus di sini -->
-
-### 6. Database (`phpMyAdmin`) *(Opsional)*
-<!-- Tempel screenshot tabel teman di phpMyAdmin setelah operasi CRUD di sini -->
+Dialog Konfirmasi
+<img width="1855" height="1072" alt="image" src="https://github.com/user-attachments/assets/41c39e73-6d45-4204-af71-231c563845e4" />
+Hasil Hapus
+<img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/05431c63-f645-482c-bb26-39e2c9c40a56" />
